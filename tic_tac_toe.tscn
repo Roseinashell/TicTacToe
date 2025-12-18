@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://b3kkjv0r3v0pv"]
+
+[ext_resource type="Texture2D" uid="uid://cpbnm4ke1fx3o" path="res://images/background.jpg" id="1_7swow"]
+[ext_resource type="Script" uid="uid://dxcgddnhw3ksm" path="res://quit.gd" id="2_mo5rn"]
+
+[node name="TicTacToe" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(575.99994, 324.00003)
+scale = Vector2(0.59999996, 0.6)
+texture = ExtResource("1_7swow")
+
+[node name="Start" type="Button" parent="."]
+offset_left = 457.0
+offset_top = 248.0
+offset_right = 649.0
+offset_bottom = 307.0
+text = "Start"
+
+[node name="Quit" type="Button" parent="."]
+offset_left = 458.0
+offset_top = 323.0
+offset_right = 650.0
+offset_bottom = 382.0
+text = "Quit"
+script = ExtResource("2_mo5rn")
+
+[connection signal="pressed" from="Start" to="Quit" method="_on_start_pressed"]
+[connection signal="pressed" from="Quit" to="Quit" method="_on_pressed"]

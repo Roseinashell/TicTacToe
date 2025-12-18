@@ -1,0 +1,164 @@
+[gd_scene load_steps=10 format=3 uid="uid://cr3n4wp7otbpq"]
+
+[ext_resource type="Texture2D" uid="uid://cpbnm4ke1fx3o" path="res://images/background.jpg" id="1_wnt6v"]
+[ext_resource type="Script" uid="uid://d3qd3kv7tjx2p" path="res://background.gd" id="2_yuxfv"]
+[ext_resource type="Texture2D" uid="uid://byeyloephcvbc" path="res://images/grid.png" id="3_2jglr"]
+[ext_resource type="Script" uid="uid://cq4rnpxmsbhd4" path="res://cell.gd" id="4_ca36m"]
+[ext_resource type="Script" uid="uid://c31r6qp13j76j" path="res://board.gd" id="4_j5m8q"]
+[ext_resource type="Texture2D" uid="uid://cgjxsarsvocxm" path="res://images/X.png" id="6_y08r1"]
+[ext_resource type="Texture2D" uid="uid://ymhp0guwxl0c" path="res://images/O.png" id="7_3ib3j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y08r1"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ib3j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Play" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(575.99994, 324.00003)
+scale = Vector2(0.59999996, 0.6)
+texture = ExtResource("1_wnt6v")
+script = ExtResource("2_yuxfv")
+
+[node name="Grid" type="Sprite2D" parent="."]
+position = Vector2(573, 371.99997)
+scale = Vector2(0.62051284, 0.57564104)
+texture = ExtResource("3_2jglr")
+
+[node name="GridContainer" type="GridContainer" parent="." node_paths=PackedStringArray("turn_label")]
+offset_left = 358.0
+offset_top = 154.0
+offset_right = 814.0
+offset_bottom = 592.0
+columns = 3
+script = ExtResource("4_j5m8q")
+turn_label = NodePath("../TurnLabel")
+
+[node name="Cell" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_y08r1")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell2" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell3" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell4" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell5" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell6" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell7" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell8" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="Cell9" type="Button" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ib3j")
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("4_ca36m")
+x_texture = ExtResource("6_y08r1")
+o_texture = ExtResource("7_3ib3j")
+
+[node name="TurnLabel" type="Label" parent="."]
+offset_left = 509.0
+offset_top = 61.0
+offset_right = 672.0
+offset_bottom = 120.0
+theme_override_font_sizes/font_size = 44
+text = "X Turn"
+horizontal_alignment = 1
+vertical_alignment = 1
